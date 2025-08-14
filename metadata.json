@@ -1,0 +1,6 @@
+{
+  "name": "Gemini Image Generator X",
+  "description": "A React application that uses the Google Gemini API to generate hyper-realistic images from user-provided text prompts. It allows users to input descriptive text and receive a generated image.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
